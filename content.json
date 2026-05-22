@@ -1,0 +1,24 @@
+{
+  "title": "Sophie Dupont",
+  "subtitle": "Coach Yoga certifiée",
+  "photo": "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=400&h=400&fit=crop",
+  "photoAlt": "Photo de Sophie",
+  "bio": "Passionnée de yoga depuis plus de 10 ans, j'accompagne mes élèves vers un équilibre entre corps et esprit. Mes cours allient douceur, respiration et bienveillance, pour tous les niveaux.",
+  "servicesTitle": "Mes services",
+  "services": [
+    {
+      "title": "Cours collectifs",
+      "description": "Séances en petit groupe pour partager l'énergie du yoga ensemble."
+    },
+    {
+      "title": "Cours particuliers",
+      "description": "Accompagnement personnalisé adapté à vos objectifs et votre rythme."
+    },
+    {
+      "title": "Stages week-end",
+      "description": "Immersions thématiques pour approfondir votre pratique du yoga."
+    }
+  ],
+  "contactLabel": "Me contacter",
+  "contactEmail": "sophie@example.com"
+}
