@@ -1,0 +1,46 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: site
+    label: Site
+    path: content.json
+    type: file
+    format: json
+    fields:
+      - name: title
+        label: Nom / Titre principal
+        type: string
+      - name: subtitle
+        label: Sous-titre
+        type: string
+      - name: photo
+        label: Photo
+        type: image
+      - name: photoAlt
+        label: Description de la photo (accessibilité)
+        type: string
+      - name: bio
+        label: Texte de présentation
+        type: text
+      - name: servicesTitle
+        label: Titre de la section services
+        type: string
+      - name: services
+        label: Services
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Titre du service
+            type: string
+          - name: description
+            label: Description
+            type: text
+      - name: contactLabel
+        label: Texte du bouton contact
+        type: string
+      - name: contactEmail
+        label: Email de contact
+        type: string
